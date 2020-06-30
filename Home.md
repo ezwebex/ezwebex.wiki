@@ -2,6 +2,12 @@
 ## Demo
 [Demonstration Video](https://gachon.alex4386.me/mobile/demo.mp4). 
 
+## Stacks
+* React Native  
+  (For cross-platform app development)
+* Android/iOS Keychain
+  (for securely saving user's username and password)
+
 ## Screenshot
 ### Main
 ![KakaoTalk_Photo_2020-06-30-16-52-59](https://user-images.githubusercontent.com/27724108/86099237-35760380-baf2-11ea-8e0e-0d7772389455.jpeg)
