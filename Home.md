@@ -1,8 +1,8 @@
 # EzWebEx Wiki
 ## Developers
-* SungYoon Ahn - Reverse Engineered webex Intent URL Generation Mechanism and Implemented in Application
+* SungYoon Ahn - Analyzed webex Intent URL Generation Mechanism and Implemented in Application
 * Sanghui Park - Cross Platform building environment, repository scaffolding (with CI) and Implemented Server Side RESTful API for accessing professors' webex links.
-* Dongkyun Yun - Reverse Engineered [Gachon University Attendance System](https://att.gachon.ac.kr), Implemented timetable loading mechanism.
+* Dongkyun Yun - Analyzed [Gachon University Attendance System](https://att.gachon.ac.kr), Implemented timetable loading mechanism.
 
 ## Demo
 [Demonstration Video](https://gachon.alex4386.me/mobile/demo.mp4). 
