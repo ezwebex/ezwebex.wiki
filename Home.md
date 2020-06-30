@@ -1,12 +1,18 @@
 # EzWebEx Wiki
+## Developers
+* SungYoon Ahn - Reverse Engineered webex Intent URL Generation Mechanism and Implementation in Application
+* Sanghui Park - Cross Platform building environment, repository scaffolding (with CI) and React Native Programming for Logging in and Logging out
+* Dongkyun Yun - Reverse Engineered Gachon University Attendance, Implemented Timetable loading mechanism.
+
 ## Demo
 [Demonstration Video](https://gachon.alex4386.me/mobile/demo.mp4). 
 
 ## Stacks
 * React Native  
-  (For cross-platform app development)
-* Android/iOS Keychain
+  (For cross-platform app development. Used Android Studio, XCode for final platform specific builds.)
+* Android/iOS Keychain  
   (for securely saving user's username and password)
+
 
 ## Screenshot
 ### Main
