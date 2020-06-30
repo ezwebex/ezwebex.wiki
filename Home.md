@@ -1,11 +1,25 @@
 # EzWebEx Wiki
+## Demo
+[Demonstration Video](https://gachon.alex4386.me/mobile/demo.mp4). 
 
-## Screenshots
+## Screenshot
 ### Main
-![image](https://user-images.githubusercontent.com/27724108/83475658-bf1dbb80-a4c9-11ea-894c-2153f4627113.png)
+![KakaoTalk_Photo_2020-06-30-16-52-59](https://user-images.githubusercontent.com/27724108/86099237-35760380-baf2-11ea-8e0e-0d7772389455.jpeg)
+
+### Login
+![KakaoTalk_Photo_2020-06-30-16-52-52](https://user-images.githubusercontent.com/27724108/86099280-40c92f00-baf2-11ea-80a3-0c80bedda126.jpeg)
 
 ### Timetable
-![image](https://user-images.githubusercontent.com/27724108/83475872-36ebe600-a4ca-11ea-87b4-b29a7c9ac27a.png)
+![KakaoTalk_Photo_2020-06-30-16-52-58](https://user-images.githubusercontent.com/27724108/86099316-4cb4f100-baf2-11ea-80e8-85cd33d1b228.jpeg)
+
+### Class Information
+![KakaoTalk_Photo_2020-06-30-16-54-27](https://user-images.githubusercontent.com/27724108/86099395-63f3de80-baf2-11ea-8e7e-de483145ab1a.jpeg)
+
+
+## Build Status
+![React Native Builder](https://github.com/ezwebex/ezwebex/workflows/React%20Native%20Builder/badge.svg)
+
 
 ## Progress Status / Issue Tracker
 Please refer to [Issue/Milestone Tracker](https://github.com/ezwebex/ezwebex/issues).
+
