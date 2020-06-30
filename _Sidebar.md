@@ -1,4 +1,4 @@
-* [Home](Home)
-* Demonstration
+* **[Home](Home)**
+* **Demonstration**
   * [Android](Android)
   * [iOS](iOS)
